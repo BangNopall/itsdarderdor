@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <title>IT Solutions - Ayo cari link yang benar mana</title>
+  <link rel="icon" href="img/itslogo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <div class="container">
+    <div class="card-img">
+      <img class="card-img__img" src="img/itslogo.png" alt="ITS Logo">
+    </div>
+    <div class="card-text">
+      <h2>Ayo coba cari dimana nih link yang benernya</h2>
+    </div>
+    <div class="my-button" id="button-container"></div>
+  </div>
+
+  <script>
+    const container = document.getElementById("button-container");
+    const correctLink = "https://bemfilkom.ub.ac.id/its/";
+    const rickRoll = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+
+    for (let i = 1; i <= 15; i++) {
+      const a = document.createElement("a");
+      a.href = (i === 9) ? correctLink : rickRoll;
+      a.target = "_blank";
+      a.innerHTML = `<span>Link ${i}</span><i></i>`;
+      container.appendChild(a);
+    }
+  </script>
+</body>
+</html>
